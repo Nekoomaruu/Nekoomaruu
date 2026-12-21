@@ -1,29 +1,7 @@
-<!--
-  ============================================================
-  GITHUB PROFILE README - Nekomaru (@Nekoomaruu)
-  Theme: Dark | Blue Ocean | Anime | Minimalist | Futuristic
-  ------------------------------------------------------------
-  HOW TO USE:
-  1. Create a repository named exactly: Nekoomaruu
-  2. Put this file inside it as README.md
-  3. Replace assets/banner.png with your own banner image
-     (or point the banner <img src> to any image URL you like)
-  ============================================================
--->
-
-<!-- ============================ BANNER ============================ -->
-<!--
-  BANNER PLACEHOLDER - replace this image with your own later.
-  Recommended size: 1280 x 400 px (fits GitHub profile width).
-  Theme suggestion: dark background, deep ocean blue, anime silhouette,
-  minimalist futuristic grid / neon light lines.
-  The path below expects: assets/banner.png inside this repository.
--->
 <div align="center">
-  <img src="./assets/banner.png" alt="Nekomaru - Backend Engineer, Bot Creator, Community Builder" width="100%" />
+  <img src="./assets/banner-kon.svg" alt="Nekomaru, Houkago Tea Time banner" width="100%" />
 </div>
 
-<!-- ============================ HEADER ============================ -->
 <h1 align="center">Nekomaru</h1>
 
 <p align="center">
@@ -35,16 +13,22 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=600&lines=Lua+%2F+Luau+Script+Developer;Discord+Bot+Engineer;TypeScript+%26+Node.js+Backend;Automation+%26+Internal+Tooling;Community+Builder" alt="Typing SVG" />
+  <img src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa sticker" height="90" />
+  <img src="https://img.shields.io/badge/HTT-Houkago_Tea_Time-e75480?style=for-the-badge&labelColor=232c3d" alt="HTT Houkago Tea Time" />
+  <img src="https://i.kym-cdn.com/photos/images/original/001/251/527/e65.gif" alt="K-On sticker" height="90" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E75480&center=true&vCenter=true&width=600&lines=Lua+%2F+Luau+Script+Developer;Discord+Bot+Engineer;TypeScript+%26+Node.js+Backend;Automation+%26+Internal+Tooling;Community+Builder" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="#contact">
-    <img src="https://img.shields.io/badge/Status-Available_for_Work-0d1117?style=for-the-badge&labelColor=0d1117&color=1f6feb&logo=statuspage&logoColor=1f6feb" alt="Available for work" />
+    <img src="https://img.shields.io/badge/Status-Available_for_Work-232c3d?style=for-the-badge&labelColor=232c3d&color=e75480&logo=statuspage&logoColor=ff8fab" alt="Available for work" />
   </a>
-  <img src="https://img.shields.io/badge/Response-Under_24h-0d1117?style=for-the-badge&labelColor=0d1117&color=1158c7&logo=maildotru&logoColor=1158c7" alt="Response time" />
-  <img src="https://img.shields.io/badge/Based_in-Kyoto,_JP-0d1117?style=for-the-badge&labelColor=0d1117&color=0b3d91&logo=googlemaps&logoColor=0b3d91" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=Nekoomaruu&label=Profile+Views&color=0d1117&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Response-Under_24h-232c3d?style=for-the-badge&labelColor=232c3d&color=87b5d6&logo=maildotru&logoColor=87b5d6" alt="Response time" />
+  <img src="https://img.shields.io/badge/Based_in-Singapore-232c3d?style=for-the-badge&labelColor=232c3d&color=e75480&logo=googlemaps&logoColor=ff8fab" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=Nekoomaruu&label=Profile+Views&color=232c3d&style=for-the-badge" alt="Profile views" />
 </p>
 
 <div align="center">
@@ -72,10 +56,6 @@
 
 </div>
 
-
----
-
-<!-- ============================ ABOUT ME ============================ -->
 ## About Me
 
 I have been writing code for about five years, and most of that time has been spent deep inside
@@ -103,26 +83,23 @@ a good portion of that work so other developers can read it, break it, and learn
   </tr>
   <tr>
     <td><b>Location</b></td>
-    <td>Sakyo Ward, Kyoto, Japan</td>
+    <td>Singapore</td>
     <td><b>Education</b></td>
     <td>Self-taught developer</td>
   </tr>
   <tr>
     <td><b>Status</b></td>
-    <td colspan="3">Happy to help with interesting projects — commission, freelance, or open source.</td>
+    <td colspan="3">Happy to help with interesting projects, commission, freelance, or open source.</td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Sakyo%20Ward,%20Kyoto,%20Japan-0d1117?style=flat-square&logo=googlemaps&logoColor=1f6feb" alt="Location" />
-  <img src="https://img.shields.io/badge/Education-Self--Taught%20Developer-0d1117?style=flat-square&logo=bookstack&logoColor=1f6feb" alt="Education" />
-  <img src="https://img.shields.io/badge/Experience-5%20Years-0d1117?style=flat-square&logo=hackthebox&logoColor=1f6feb" alt="Experience" />
-  <img src="https://img.shields.io/badge/Timezone-JST%20(UTC%2B9)-0d1117?style=flat-square&logo=clockify&logoColor=1f6feb" alt="Timezone" />
+  <img src="https://img.shields.io/badge/Location-Singapore-232c3d?style=flat-square&logo=googlemaps&logoColor=ff8fab" alt="Location" />
+  <img src="https://img.shields.io/badge/Education-Self--Taught%20Developer-232c3d?style=flat-square&logo=bookstack&logoColor=ff8fab" alt="Education" />
+  <img src="https://img.shields.io/badge/Experience-5%20Years-232c3d?style=flat-square&logo=hackthebox&logoColor=ff8fab" alt="Experience" />
+  <img src="https://img.shields.io/badge/Timezone-SGT%20(UTC%2B8)-232c3d?style=flat-square&logo=clockify&logoColor=ff8fab" alt="Timezone" />
 </p>
 
----
-
-<!-- ============================ WHAT I DO ============================ -->
 ## What I Do
 
 <table>
@@ -139,7 +116,7 @@ a good portion of that work so other developers can read it, break it, and learn
       <h3>Discord Bots</h3>
       <p>
         Slash commands, moderation, ticketing, giveaways, role automation and
-        AI assistants — built for servers with real traffic, not demos.
+        AI assistants, built for servers with real traffic, not demos.
       </p>
       <sub>Discord.js • TypeScript • Webhooks • Sharding</sub>
     </td>
@@ -164,7 +141,7 @@ a good portion of that work so other developers can read it, break it, and learn
     <td valign="top">
       <h3>Web &amp; Interfaces</h3>
       <p>
-        Dashboards and landing pages for the bots and services I run —
+        Dashboards and landing pages for the bots and services I run,
         clean, responsive, dark-first, and fast to load.
       </p>
       <sub>HTML • CSS • Tailwind • React • Next.js</sub>
@@ -180,9 +157,6 @@ a good portion of that work so other developers can read it, break it, and learn
   </tr>
 </table>
 
----
-
-<!-- ============================ TECH STACK ============================ -->
 ## Tech Stack
 
 ### Languages
@@ -191,26 +165,10 @@ a good portion of that work so other developers can read it, break it, and learn
   <img src="https://skillicons.dev/icons?i=ts,js,python,lua,java,cpp,go,php,html,css&theme=dark" alt="Languages" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=1f6feb" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=1f6feb" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Luau-0d1117?style=flat-square&logo=robloxstudio&logoColor=1f6feb" alt="Luau" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=1f6feb" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=1f6feb" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1f6feb" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=1f6feb" alt="SQL" />
-</p>
-
 ### Frameworks &amp; Runtimes
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,bun,laravel&theme=dark" alt="Frameworks" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Discord.js-0d1117?style=flat-square&logo=discord&logoColor=1f6feb" alt="Discord.js" />
-  <img src="https://img.shields.io/badge/Elysia.js-0d1117?style=flat-square&logo=bun&logoColor=1f6feb" alt="Elysia.js" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=1f6feb" alt="Tailwind CSS" />
 </p>
 
 ### Tools &amp; Platforms
@@ -219,60 +177,56 @@ a good portion of that work so other developers can read it, break it, and learn
   <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Tools" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Roblox%20Studio-0d1117?style=flat-square&logo=roblox&logoColor=1f6feb" alt="Roblox Studio" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat-square&logo=githubactions&logoColor=1f6feb" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Arc%20Browser-0d1117?style=flat-square&logo=arc&logoColor=1f6feb" alt="Arc Browser" />
-</p>
-
----
-
-<!-- ============================ SKILL LEVELS ============================ -->
 ## Skill Overview
 
 | Area | Stack | Level |
 | :-- | :-- | :-- |
-| Lua / Luau scripting | Luau, Roblox Studio, Rojo | `████████████████████` Advanced |
-| Discord bot development | Discord.js, TypeScript | `████████████████████` Advanced |
-| Backend services | Node.js, Express, Elysia.js | `████████████████░░░░` Strong |
-| TypeScript | TS, type-safe APIs | `████████████████░░░░` Strong |
-| Automation &amp; scripting | Python, Bash, Actions | `███████████████░░░░░` Strong |
-| Databases | PostgreSQL, MongoDB | `█████████████░░░░░░░` Comfortable |
-| Frontend | HTML, CSS, Tailwind, React | `████████████░░░░░░░░` Comfortable |
-| Systems &amp; DevOps | Linux, Docker, CI/CD | `███████████░░░░░░░░░` Comfortable |
+| Lua / Luau scripting | Luau, Roblox Studio, Rojo | <img src="https://img.shields.io/badge/Advanced-100%25-e75480?style=flat-square&labelColor=232c3d" alt="Advanced 100%" /> |
+| Discord bot development | Discord.js, TypeScript | <img src="https://img.shields.io/badge/Advanced-100%25-e75480?style=flat-square&labelColor=232c3d" alt="Advanced 100%" /> |
+| Backend services | Node.js, Express, Elysia.js | <img src="https://img.shields.io/badge/Strong-80%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 80%" /> |
+| TypeScript | TS, type-safe APIs | <img src="https://img.shields.io/badge/Strong-80%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 80%" /> |
+| Automation &amp; scripting | Python, Bash, Actions | <img src="https://img.shields.io/badge/Strong-75%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 75%" /> |
+| Databases | PostgreSQL, MongoDB | <img src="https://img.shields.io/badge/Comfortable-65%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 65%" /> |
+| Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Comfortable-60%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 60%" /> |
+| Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Comfortable-55%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 55%" /> |
 
----
+## Pinned Projects
 
-<!-- ============================ PINNED PROJECT ============================ -->
-## Pinned Project
-
-<!--
-  This renders a live GitHub pin card for the repo (stars, forks, language, description
-  pulled directly from GitHub). Update the repo= param below if the repo name differs.
--->
 <div align="center">
-  <a href="https://github.com/Nekoomaruu/ChupiGPT">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Nekoomaruu&repo=ChupiGpt&theme=onedark&hide_border=true&bg_color=0d1117&title_color=1f6feb&icon_color=1f6feb&text_color=c9d1d9" alt="ChupiGPT pinned repo" />
+  <a href="https://github.com/Nekoomaruu/ChupiGpt">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Nekoomaruu&repo=ChupiGpt&theme=onedark&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9" alt="ChupiGpt pinned repo" />
+  </a>
+  <a href="https://github.com/Nekoomaruu/badgeidler-extra">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Nekoomaruu&repo=badgeidler-extra&theme=onedark&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9" alt="badgeidler-extra pinned repo" />
   </a>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Assistant-0d1117?style=flat-square&logo=openai&logoColor=1f6feb" alt="AI assistant" />
-  <img src="https://img.shields.io/badge/Discord%20Bot-0d1117?style=flat-square&logo=discord&logoColor=1f6feb" alt="Discord bot" />
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=1f6feb" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Automation-0d1117?style=flat-square&logo=githubactions&logoColor=1f6feb" alt="Automation" />
+  <img src="https://img.shields.io/badge/AI%20Assistant-232c3d?style=flat-square&logo=openai&logoColor=ff8fab" alt="AI assistant" />
+  <img src="https://img.shields.io/badge/Discord%20Bot-232c3d?style=flat-square&logo=discord&logoColor=ff8fab" alt="Discord bot" />
+  <img src="https://img.shields.io/badge/TypeScript-232c3d?style=flat-square&logo=typescript&logoColor=ff8fab" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=ff8fab" alt="Automation" />
 </p>
 
-**ChupiGPT** — a personal AI assistant built for Discord communities: conversational help, moderation support, everyday utilities, and automation in a single bot.
+**ChupiGPT**, a personal AI assistant built for Discord communities: conversational help, moderation support, everyday utilities, and automation in a single bot.
 
 - Context-aware conversations scoped per channel and per user
 - Slash-command first, with permission-aware moderation helpers
 - Modular command loader so new features drop in without redeploy pain
 - Structured logging and graceful failure handling for long uptime
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-232c3d?style=flat-square&logo=python&logoColor=ff8fab" alt="Python" />
+  <img src="https://img.shields.io/badge/Discord-232c3d?style=flat-square&logo=discord&logoColor=87b5d6" alt="Discord" />
+  <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=f2c14e" alt="Automation" />
+</p>
 
-<!-- ============================ PROJECTS ============================ -->
+**badgeidler-extra** is a Python utility for Discord badge and playtime statistics. It runs simulated game sessions that Discord recognizes, so a profile library and its badges can grow without launching the actual games.
+
+- Simulated sessions for expanding a Discord game library
+- Playtime statistics without running the games themselves
+- Simple Python tooling, easy to run and adjust
+
 <table>
 <tr>
 <td valign="top" width="50%">
@@ -298,53 +252,22 @@ a good portion of that work so other developers can read it, break it, and learn
 </tr>
 </table>
 
----
-
-<!-- ============================ PHILOSOPHY ============================ -->
-## Engineering Philosophy
-
-| Principle | What it means to me |
-| :-- | :-- |
-| **Clean Code** | Readable today, maintainable a year from now. |
-| **Simple Solutions** | The smallest thing that solves the real problem wins. |
-| **User Experience First** | A tool nobody enjoys using is a tool nobody uses. |
-| **Ship, Then Refine** | Working and shipped beats perfect and unreleased. |
-| **Keep Learning** | Every project should teach me something new. |
-| **Publish and Share** | Ship it, document it, let others learn from it. |
-
----
-
-<!-- ============================ WORKFLOW ============================ -->
 <table>
 <tr>
-<td valign="top" width="50%">
-
-### Daily Workflow
-
-1. Review community reports and bot logs
-2. Triage issues and patch whatever is breaking
-3. Deep work block — features and refactors
-4. Test in a staging Discord server / Roblox place
-5. Ship, document, and note what to improve next
-
-</td>
-<td valign="top" width="50%">
+<td valign="top" width="100%">
 
 ### Favorite Technologies
 
-- **TypeScript** — types catch the bugs I would ship at 2am
-- **Luau** — expressive and fast where it matters
-- **Node.js + Discord.js** — bots that feel instant
-- **Elysia.js** — tiny, quick backends
-- **Linux + VS Code** — my default working environment
+- **TypeScript**, types catch the bugs I would ship at 2am
+- **Luau**, expressive and fast where it matters
+- **Node.js + Discord.js**, bots that feel instant
+- **Elysia.js**, tiny, quick backends
+- **Linux + VS Code**, my default working environment
 
 </td>
 </tr>
 </table>
 
----
-
-<!-- ============================ FOCUS ============================ -->
 ## Current Focus
 
 - Expanding **ChupiGPT** with smarter context handling and moderation utilities
@@ -356,48 +279,23 @@ a good portion of that work so other developers can read it, break it, and learn
 ## Currently Learning
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-Advanced%20Types-0d1117?style=flat-square&logo=typescript&logoColor=1f6feb" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Go-Concurrency%20%26%20Services-0d1117?style=flat-square&logo=go&logoColor=1f6feb" alt="Go" />
-  <img src="https://img.shields.io/badge/Elysia.js-High%20Perf%20APIs-0d1117?style=flat-square&logo=bun&logoColor=1f6feb" alt="Elysia.js" />
-  <img src="https://img.shields.io/badge/SQL-Query%20Optimization-0d1117?style=flat-square&logo=postgresql&logoColor=1f6feb" alt="SQL" />
-  <img src="https://img.shields.io/badge/System%20Design-Scalable%20Bots-0d1117?style=flat-square&logo=databricks&logoColor=1f6feb" alt="System design" />
+  <img src="https://img.shields.io/badge/TypeScript-Advanced%20Types-232c3d?style=flat-square&logo=typescript&logoColor=ff8fab" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Go-Concurrency%20%26%20Services-232c3d?style=flat-square&logo=go&logoColor=ff8fab" alt="Go" />
+  <img src="https://img.shields.io/badge/Elysia.js-High%20Perf%20APIs-232c3d?style=flat-square&logo=bun&logoColor=ff8fab" alt="Elysia.js" />
+  <img src="https://img.shields.io/badge/SQL-Query%20Optimization-232c3d?style=flat-square&logo=postgresql&logoColor=ff8fab" alt="SQL" />
+  <img src="https://img.shields.io/badge/System%20Design-Scalable%20Bots-232c3d?style=flat-square&logo=databricks&logoColor=ff8fab" alt="System design" />
 </p>
 
----
-
-## Fun Facts
-
-- Based in Kyoto — quiet streets are underrated for debugging.
-- Fully self-taught; documentation has been my longest-running mentor.
-- I edit motion graphics in After Effects when I need a break from code.
-- Half my best ideas start as "this should only take five minutes".
-
----
-
-<!-- ============================ GITHUB ANALYTICS ============================ -->
 ## GitHub Analytics
-
-<!--
-  NOTE ABOUT THE CARDS BELOW
-  The official github-readme-stats.vercel.app instance is frequently rate limited
-  (returns HTTP 503) and github-profile-trophy.vercel.app currently returns HTTP 402,
-  which is why those cards showed up as broken images.
-  The URLs below use public mirrors / maintained hosts that are working:
-    - stats + top languages : github-readme-stats-sigma-five.vercel.app
-    - streak                : streak-stats.demolab.com  (herokuapp host is dead)
-    - trophies              : github-profile-trophy-eight.vercel.app
-  If a card ever breaks again, the most reliable fix is self-hosting
-  github-readme-stats on your own free Vercel account and swapping the domain.
--->
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Nekoomaruu&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=1f6feb&icon_color=1f6feb&text_color=c9d1d9&ring_color=1f6feb&cache_seconds=86400" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Nekoomaruu&hide_border=true&background=0d1117&stroke=21262d&ring=1f6feb&fire=58a6ff&currStreakLabel=1f6feb&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Nekoomaruu&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9&ring_color=ff8fab&cache_seconds=86400" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Nekoomaruu&hide_border=true&background=232c3d&stroke=87b5d6&ring=ff8fab&fire=e75480&currStreakLabel=e75480&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=d8c9ae&dates=d8c9ae" alt="GitHub streak" />
 
   <br /><br />
 
-  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Nekoomaruu&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=1f6feb&text_color=c9d1d9&cache_seconds=86400" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Nekoomaruu&layout=compact&langs_count=8&hide_border=true&bg_color=232c3d&title_color=ff8fab&text_color=f5ead9&cache_seconds=86400" alt="Top languages" />
 
   <br /><br />
 
@@ -405,22 +303,15 @@ a good portion of that work so other developers can read it, break it, and learn
 
   <br /><br />
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nekoomaruu&theme=github-compact&bg_color=0d1117&color=1f6feb&line=1f6feb&point=c9d1d9&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nekoomaruu&theme=github-compact&bg_color=232c3d&color=ff8fab&line=e75480&point=c9d1d9&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
 
   <br /><br />
 
-  <!--
-    SNAKE CONTRIBUTION ANIMATION
-    Requires the Platane/snk GitHub Action writing to the `output` branch.
-    A ready-to-use workflow is included in this zip: .github/workflows/snake.yml
-  -->
+  
   <img src="https://raw.githubusercontent.com/Nekoomaruu/Nekoomaruu/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </div>
 
----
-
-<!-- ============================ CONTACT ============================ -->
 <a id="contact"></a>
 ## Contact
 
@@ -446,6 +337,11 @@ code related, and the community server if you just want to hang around and see w
     <td>Support, updates, bot demos, general chat</td>
   </tr>
   <tr>
+    <td><b>Website</b></td>
+    <td><a href="https://nekomarugg.xyz/">nekomarugg.xyz</a></td>
+    <td>Portfolio and project showcase</td>
+  </tr>
+  <tr>
     <td><b>GitHub</b></td>
     <td><a href="https://github.com/Nekoomaruu">@Nekoomaruu</a></td>
     <td>Issues, pull requests, code review</td>
@@ -465,19 +361,22 @@ code related, and the community server if you just want to hang around and see w
 <br />
 
   <a href="https://discord.com/users/">
-    <img src="https://img.shields.io/badge/Discord-neko.sql-0d1117?style=for-the-badge&logo=discord&logoColor=1f6feb" alt="Discord" />
+    <img src="https://img.shields.io/badge/Discord-neko.sql-232c3d?style=for-the-badge&logo=discord&logoColor=ff8fab" alt="Discord" />
   </a>
   <a href="https://posronda.my.id/discord">
-    <img src="https://img.shields.io/badge/Community-Join_Server-0d1117?style=for-the-badge&logo=discord&logoColor=1f6feb" alt="Community server" />
+    <img src="https://img.shields.io/badge/Community-Join_Server-232c3d?style=for-the-badge&logo=discord&logoColor=ff8fab" alt="Community server" />
   </a>
   <a href="https://x.com/Nekomaru1_">
-    <img src="https://img.shields.io/badge/Twitter%2FX-Nekomaru1__-0d1117?style=for-the-badge&logo=x&logoColor=1f6feb" alt="Twitter / X" />
+    <img src="https://img.shields.io/badge/Twitter%2FX-Nekomaru1__-232c3d?style=for-the-badge&logo=x&logoColor=ff8fab" alt="Twitter / X" />
   </a>
   <a href="https://twitch.tv/nekomarupibi">
-    <img src="https://img.shields.io/badge/Twitch-nekomarupibi-0d1117?style=for-the-badge&logo=twitch&logoColor=1f6feb" alt="Twitch" />
+    <img src="https://img.shields.io/badge/Twitch-nekomarupibi-232c3d?style=for-the-badge&logo=twitch&logoColor=ff8fab" alt="Twitch" />
+  </a>
+  <a href="https://nekomarugg.xyz/">
+    <img src="https://img.shields.io/badge/Website-nekomarugg.xyz-232c3d?style=for-the-badge&logo=googlechrome&logoColor=ff8fab" alt="Website" />
   </a>
   <a href="https://github.com/Nekoomaruu">
-    <img src="https://img.shields.io/badge/GitHub-Nekoomaruu-0d1117?style=for-the-badge&logo=github&logoColor=1f6feb" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Nekoomaruu-232c3d?style=for-the-badge&logo=github&logoColor=ff8fab" alt="GitHub" />
   </a>
 
 </div>
@@ -508,7 +407,7 @@ code related, and the community server if you just want to hang around and see w
 </table>
 
 <p align="center">
-  <i>Open for commission, freelance, and open source collaboration — feel free to reach out.</i>
+  <i>Open for commission, freelance, and open source collaboration, feel free to reach out.</i>
 </p>
 
 <div align="center">
