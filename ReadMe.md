@@ -1,6 +1,10 @@
 <div align="center">
-  <img src="./assets/banner-kon.svg" alt="Nekomaru, Houkago Tea Time banner" width="100%" />
+  <img src="https://media.tenor.com/AisVHiHKS-UAAAAd/kon.gif" alt="Houkago Tea Time, Yui, Mio, Ritsu, Mugi and Azusa together" width="100%" />
 </div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTT-Houkago_Tea_Time-e75480?style=for-the-badge&labelColor=232c3d" alt="HTT Houkago Tea Time" />
+</p>
 
 <h1 align="center">Nekomaru</h1>
 
@@ -12,11 +16,30 @@
   <i>Building useful tools for Roblox and Discord communities.</i>
 </p>
 
-<p align="center">
-  <img src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa sticker" height="90" />
-  <img src="https://img.shields.io/badge/HTT-Houkago_Tea_Time-e75480?style=for-the-badge&labelColor=232c3d" alt="HTT Houkago Tea Time" />
-  <img src="https://i.kym-cdn.com/photos/images/original/001/251/527/e65.gif" alt="K-On sticker" height="90" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="20%">
+      <img src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa" width="150" /><br />
+      <b>Yui</b><br /><sub>Lead Guitar / Vocal</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://media1.tenor.com/m/rMvbc2LhlkMAAAAd/dizzy-dizzydizzy.gif" alt="Mio Akiyama" width="150" /><br />
+      <b>Mio</b><br /><sub>Bass / Vocal</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://media1.tenor.com/m/BatryBMaZWgAAAAd/ritsu-kon.gif" alt="Ritsu Tainaka" width="150" /><br />
+      <b>Ritsu</b><br /><sub>Drums</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://media1.tenor.com/m/h3bNLjN5dj4AAAAd/mugi-tsumugi.gif" alt="Tsumugi Kotobuki" width="150" /><br />
+      <b>Mugi</b><br /><sub>Keyboard</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="https://media1.tenor.com/m/T9NNC5m5i9QAAAAd/happy-smile.gif" alt="Azusa Nakano" width="150" /><br />
+      <b>Azusa</b><br /><sub>Rhythm Guitar</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E75480&center=true&vCenter=true&width=600&lines=Lua+%2F+Luau+Script+Developer;Discord+Bot+Engineer;TypeScript+%26+Node.js+Backend;Automation+%26+Internal+Tooling;Community+Builder" alt="Typing SVG" />
