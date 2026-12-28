@@ -58,6 +58,8 @@
   <b>Commission</b> open &nbsp;•&nbsp; <b>Freelance / Contract</b> open &nbsp;•&nbsp; <b>Open Source</b> always open &nbsp;•&nbsp; <b>Mentoring</b> limited slots
 </p>
 
+<img align="right" src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa" width="110" />
+
 ## About Me
 
 I have been writing code for about five years, and most of that time has been spent deep inside
@@ -75,6 +77,8 @@ a good portion of that work so other developers can read it, break it, and learn
 - **Experience:** ~5 years, self-taught
 - **Location:** Singapore, SGT (UTC+8)
 - **Status:** Happy to help with interesting projects, commission, freelance, or open source.
+
+<img align="right" src="https://media1.tenor.com/m/BatryBMaZWgAAAAd/ritsu-kon.gif" alt="Ritsu Tainaka" width="110" />
 
 ## What I Do
 
@@ -102,6 +106,8 @@ Dashboards and landing pages for the bots and services I run, clean, responsive,
 Structuring servers, onboarding flows, moderation policy, and events. Engineering is only half of keeping a community healthy.
 <sub>Moderation • Onboarding • Events • Support</sub>
 
+<img align="right" src="https://media1.tenor.com/m/rMvbc2LhlkMAAAAd/dizzy-dizzydizzy.gif" alt="Mio Akiyama" width="110" />
+
 ## Tech Stack
 
 ### Languages
@@ -122,6 +128,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
   <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Tools" />
 </p>
 
+<img align="right" src="https://media1.tenor.com/m/h3bNLjN5dj4AAAAd/mugi-tsumugi.gif" alt="Tsumugi Kotobuki" width="110" />
+
 ## Skill Overview
 
 | Area | Stack | Level |
@@ -134,6 +142,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 | Databases | PostgreSQL, MongoDB | <img src="https://img.shields.io/badge/Comfortable-65%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 65%" /> |
 | Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Comfortable-60%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 60%" /> |
 | Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Comfortable-55%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 55%" /> |
+
+<img align="right" src="https://media1.tenor.com/m/T9NNC5m5i9QAAAAd/happy-smile.gif" alt="Azusa Nakano" width="110" />
 
 ## Pinned Projects
 
@@ -199,6 +209,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 
 
+<img align="right" src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa" width="110" />
+
 ## Current Focus
 
 - Expanding **ChupiGPT** with smarter context handling and moderation utilities
@@ -206,6 +218,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 - Writing reusable **Luau modules** for Roblox tooling
 - Building a small web dashboard (HTML / CSS / React) for bot configuration
 - Growing and moderating my community server
+
+<img align="right" src="https://media1.tenor.com/m/rMvbc2LhlkMAAAAd/dizzy-dizzydizzy.gif" alt="Mio Akiyama" width="110" />
 
 ## Currently Learning
 
@@ -216,6 +230,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
   <img src="https://img.shields.io/badge/SQL-Query%20Optimization-232c3d?style=flat-square&logo=postgresql&logoColor=ff8fab" alt="SQL" />
   <img src="https://img.shields.io/badge/System%20Design-Scalable%20Bots-232c3d?style=flat-square&logo=databricks&logoColor=ff8fab" alt="System design" />
 </p>
+
+<img align="right" src="https://media1.tenor.com/m/BatryBMaZWgAAAAd/ritsu-kon.gif" alt="Ritsu Tainaka" width="110" />
 
 ## GitHub Analytics
 
@@ -244,6 +260,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 </div>
 
 <a id="contact"></a>
+<img align="right" src="https://media1.tenor.com/m/h3bNLjN5dj4AAAAd/mugi-tsumugi.gif" alt="Tsumugi Kotobuki" width="110" />
+
 ## Contact
 
 I keep communication simple: **Discord is the fastest way to reach me**, GitHub issues for anything
@@ -285,3 +303,11 @@ code related, and the community server if you just want to hang around and see w
   <sub>Any security or exploit research mentioned in my work is strictly for educational and defensive purposes.</sub>
 
 </div>
+
+<p align="center">
+  <img src="https://media.tenor.com/AisVHiHKS-UAAAAd/kon.gif" alt="Houkago Tea Time together" width="100%" />
+</p>
+
+<p align="center">
+  <i>Teh sudah diseduh. Sampai jumpa sepulang sekolah.</i>
+</p>
