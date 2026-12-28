@@ -19,23 +19,23 @@
 <table align="center">
   <tr>
     <td align="center" width="20%">
-      <img src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa" width="150" /><br />
+      <img src="assets/yui-1.png" alt="Yui Hirasawa" width="150" /><br />
       <b>Yui</b><br /><sub>Lead Guitar / Vocal</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://media1.tenor.com/m/rMvbc2LhlkMAAAAd/dizzy-dizzydizzy.gif" alt="Mio Akiyama" width="150" /><br />
+      <img src="assets/mio-2.png" alt="Mio Akiyama" width="150" /><br />
       <b>Mio</b><br /><sub>Bass / Vocal</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://media1.tenor.com/m/BatryBMaZWgAAAAd/ritsu-kon.gif" alt="Ritsu Tainaka" width="150" /><br />
+      <img src="assets/ritsu-1.png" alt="Ritsu Tainaka" width="150" /><br />
       <b>Ritsu</b><br /><sub>Drums</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://media1.tenor.com/m/h3bNLjN5dj4AAAAd/mugi-tsumugi.gif" alt="Tsumugi Kotobuki" width="150" /><br />
+      <img src="assets/mugi-1.png" alt="Tsumugi Kotobuki" width="150" /><br />
       <b>Mugi</b><br /><sub>Keyboard</sub>
     </td>
     <td align="center" width="20%">
-      <img src="https://media1.tenor.com/m/T9NNC5m5i9QAAAAd/happy-smile.gif" alt="Azusa Nakano" width="150" /><br />
+      <img src="assets/azusa-1.png" alt="Azusa Nakano" width="150" /><br />
       <b>Azusa</b><br /><sub>Rhythm Guitar</sub>
     </td>
   </tr>
@@ -58,7 +58,7 @@
   <b>Commission</b> open &nbsp;•&nbsp; <b>Freelance / Contract</b> open &nbsp;•&nbsp; <b>Open Source</b> always open &nbsp;•&nbsp; <b>Mentoring</b> limited slots
 </p>
 
-<img align="right" src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa" width="110" />
+<img align="right" src="assets/yui-2.png" alt="Yui Hirasawa" width="130" />
 
 ## About Me
 
@@ -78,7 +78,7 @@ a good portion of that work so other developers can read it, break it, and learn
 - **Location:** Singapore, SGT (UTC+8)
 - **Status:** Happy to help with interesting projects, commission, freelance, or open source.
 
-<img align="right" src="https://media1.tenor.com/m/BatryBMaZWgAAAAd/ritsu-kon.gif" alt="Ritsu Tainaka" width="110" />
+<img align="right" src="assets/ritsu-2.png" alt="Ritsu Tainaka" width="130" />
 
 ## What I Do
 
@@ -106,7 +106,7 @@ Dashboards and landing pages for the bots and services I run, clean, responsive,
 Structuring servers, onboarding flows, moderation policy, and events. Engineering is only half of keeping a community healthy.
 <sub>Moderation • Onboarding • Events • Support</sub>
 
-<img align="right" src="https://media1.tenor.com/m/rMvbc2LhlkMAAAAd/dizzy-dizzydizzy.gif" alt="Mio Akiyama" width="110" />
+<img align="right" src="assets/mio-1.png" alt="Mio Akiyama" width="130" />
 
 ## Tech Stack
 
@@ -128,7 +128,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
   <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Tools" />
 </p>
 
-<img align="right" src="https://media1.tenor.com/m/h3bNLjN5dj4AAAAd/mugi-tsumugi.gif" alt="Tsumugi Kotobuki" width="110" />
+<img align="right" src="assets/mugi-2.png" alt="Tsumugi Kotobuki" width="130" />
 
 ## Skill Overview
 
@@ -143,7 +143,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 | Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Comfortable-60%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 60%" /> |
 | Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Comfortable-55%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 55%" /> |
 
-<img align="right" src="https://media1.tenor.com/m/T9NNC5m5i9QAAAAd/happy-smile.gif" alt="Azusa Nakano" width="110" />
+<img align="right" src="assets/azusa-2.png" alt="Azusa Nakano" width="130" />
 
 ## Pinned Projects
 
@@ -209,7 +209,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 
 
-<img align="right" src="https://media1.tenor.com/m/ghk-0TJQlQ0AAAAC/yui-hirasawa.gif" alt="Yui Hirasawa" width="110" />
+<img align="right" src="assets/yui-1.png" alt="Yui Hirasawa" width="130" />
 
 ## Current Focus
 
@@ -219,7 +219,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 - Building a small web dashboard (HTML / CSS / React) for bot configuration
 - Growing and moderating my community server
 
-<img align="right" src="https://media1.tenor.com/m/rMvbc2LhlkMAAAAd/dizzy-dizzydizzy.gif" alt="Mio Akiyama" width="110" />
+<img align="right" src="assets/mio-2.png" alt="Mio Akiyama" width="130" />
 
 ## Currently Learning
 
@@ -231,7 +231,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
   <img src="https://img.shields.io/badge/System%20Design-Scalable%20Bots-232c3d?style=flat-square&logo=databricks&logoColor=ff8fab" alt="System design" />
 </p>
 
-<img align="right" src="https://media1.tenor.com/m/BatryBMaZWgAAAAd/ritsu-kon.gif" alt="Ritsu Tainaka" width="110" />
+<img align="right" src="assets/ritsu-1.png" alt="Ritsu Tainaka" width="130" />
 
 ## GitHub Analytics
 
@@ -246,7 +246,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
   <br /><br />
 
-  <img src="https://github-profile-trophy-eight.vercel.app/?username=Nekoomaruu&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
+  <img width="100%" src="https://github-profile-trophy-eight.vercel.app/?username=Nekoomaruu&theme=onedark&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15" alt="Trophies" />
 
   <br /><br />
 
@@ -260,7 +260,7 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 </div>
 
 <a id="contact"></a>
-<img align="right" src="https://media1.tenor.com/m/h3bNLjN5dj4AAAAd/mugi-tsumugi.gif" alt="Tsumugi Kotobuki" width="110" />
+<img align="right" src="assets/mugi-1.png" alt="Tsumugi Kotobuki" width="130" />
 
 ## Contact
 
