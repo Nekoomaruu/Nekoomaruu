@@ -250,26 +250,17 @@ I keep communication simple: **Discord is the fastest way to reach me**, GitHub 
 code related, and the community server if you just want to hang around and see what I am building.
 
 <div align="center">
-
-  <a href="https://discord.com/users/">
-    <img src="https://img.shields.io/badge/Discord-neko.sql-232c3d?style=for-the-badge&logo=discord&logoColor=ff8fab" alt="Discord" />
-  </a>
-  <a href="https://posronda.my.id/discord">
-    <img src="https://img.shields.io/badge/Community-Join_Server-232c3d?style=for-the-badge&logo=discord&logoColor=ff8fab" alt="Community server" />
-  </a>
-  <a href="https://x.com/Nekomaru1_">
-    <img src="https://img.shields.io/badge/Twitter%2FX-Nekomaru1__-232c3d?style=for-the-badge&logo=x&logoColor=ff8fab" alt="Twitter / X" />
-  </a>
-  <a href="https://twitch.tv/nekomarupibi">
-    <img src="https://img.shields.io/badge/Twitch-nekomarupibi-232c3d?style=for-the-badge&logo=twitch&logoColor=ff8fab" alt="Twitch" />
-  </a>
-  <a href="https://nekomarugg.xyz/">
-    <img src="https://img.shields.io/badge/Website-nekomarugg.xyz-232c3d?style=for-the-badge&logo=googlechrome&logoColor=ff8fab" alt="Website" />
-  </a>
-  <a href="https://github.com/Nekoomaruu">
-    <img src="https://img.shields.io/badge/GitHub-Nekoomaruu-232c3d?style=for-the-badge&logo=github&logoColor=ff8fab" alt="GitHub" />
-  </a>
-
+  <a href="https://discord.com/users/" title="Discord: neko.sql"><img src="https://cdn.simpleicons.org/discord/ff8fab" height="40" alt="Discord" /></a>
+  &nbsp;&nbsp;
+  <a href="https://posronda.my.id/discord" title="Community server"><img src="https://cdn.simpleicons.org/discord/87b5d6" height="40" alt="Community server" /></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/Nekomaru1_" title="X: @Nekomaru1_"><img src="https://cdn.simpleicons.org/x/f5ead9" height="40" alt="X" /></a>
+  &nbsp;&nbsp;
+  <a href="https://twitch.tv/nekomarupibi" title="Twitch: nekomarupibi"><img src="https://cdn.simpleicons.org/twitch/ff8fab" height="40" alt="Twitch" /></a>
+  &nbsp;&nbsp;
+  <a href="https://nekomarugg.xyz/" title="Website: nekomarugg.xyz"><img src="https://cdn.simpleicons.org/googlechrome/87b5d6" height="40" alt="Website" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Nekoomaruu" title="GitHub: @Nekoomaruu"><img src="https://cdn.simpleicons.org/github/f5ead9" height="40" alt="GitHub" /></a>
 </div>
 
 ### Before You Message Me
