@@ -209,7 +209,7 @@ Setting up servers, onboarding flows, mod policy, events. The code is honestly o
 
 ## Current Focus
 
-- Migrating my Discord bot stack to **TypeScript** on a shared backend service
+- Moving my Discord bot stack over to TypeScript on one shared backend
 - Writing Luau modules I'll actually reuse for Roblox tooling
 - A small web dashboard (HTML / CSS / React) for bot settings, so I stop editing config files by hand
 - Growing my community server and keeping it moderated
