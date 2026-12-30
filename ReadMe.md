@@ -98,7 +98,7 @@ a good portion of that work so other developers can read it, break it, and learn
   <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=ff8fab" alt="Automation" />
 </p>
 
-**ChupiGPT** is a playful local parody of an AI assistant for Discord communities — not a real AI bot. It runs entirely on your own machine with no model, no API, and no internet connection, so the fun is in the concept and the imitation, not in genuine AI reasoning.
+**ChupiGPT** is a playful local parody of an AI assistant for Discord communities, not a real AI bot. It runs entirely on your own machine with no model, no API, and no internet connection, so the fun is in the concept and the imitation, not in genuine AI reasoning.
 
 - Runs locally and offline: no AI model, no API keys, and no internet required
 - A parody concept, so expect intentionally simple, playful responses rather than real AI answers
@@ -111,7 +111,7 @@ a good portion of that work so other developers can read it, break it, and learn
   <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=f2c14e" alt="Automation" />
 </p>
 
-**badgeidler-extra** is a small Python utility that runs a simulated game session locally on your own machine, which Discord then records as playtime for that title. To be clear about how it works: the actual game is never launched or played — only the local session is running while Discord tracks the time.
+**badgeidler-extra** is a small Python utility that runs a simulated game session locally on your own machine, which Discord then records as playtime for that title. To be clear about how it works: the actual game is never launched or played. Only the local session is running while Discord tracks the time.
 
 - Runs a local simulated session so Discord can record playtime for a chosen title
 - The recorded time reflects the simulated session, not actual gameplay, progress, or achievements in the game
