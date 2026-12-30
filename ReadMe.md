@@ -213,7 +213,6 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 ## Current Focus
 
-- Expanding **ChupiGPT** with smarter context handling and moderation utilities
 - Migrating my Discord bot stack to **TypeScript** on a shared backend service
 - Writing reusable **Luau modules** for Roblox tooling
 - Building a small web dashboard (HTML / CSS / React) for bot configuration
