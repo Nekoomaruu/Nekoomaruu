@@ -49,7 +49,7 @@
   <a href="#contact">
     <img src="https://img.shields.io/badge/Status-Available_for_Work-232c3d?style=for-the-badge&labelColor=232c3d&color=e75480&logo=statuspage&logoColor=ff8fab" alt="Available for work" />
   </a>
-  <img src="https://img.shields.io/badge/Response-Under_24h-232c3d?style=for-the-badge&labelColor=232c3d&color=87b5d6&logo=maildotru&logoColor=87b5d6" alt="Response time" />
+  <img src="https://img.shields.io/badge/Response_time-varies-232c3d?style=for-the-badge&labelColor=232c3d&color=87b5d6&logo=maildotru&logoColor=87b5d6" alt="Response time" />
   <img src="https://img.shields.io/badge/Based_in-Singapore-232c3d?style=for-the-badge&labelColor=232c3d&color=e75480&logo=googlemaps&logoColor=ff8fab" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=Nekoomaruu&label=Profile+Views&color=232c3d&style=for-the-badge" alt="Profile views" />
 </p>
@@ -65,7 +65,7 @@
 I have been writing code for about five years, and most of that time has been spent deep inside
 **Lua / Luau scripting**, **Discord bot development**, and **backend services** that keep communities running.
 
-I like tools that quietly do their job: automation for Roblox workflows, bots that never need babysitting,
+I like tools that quietly do their job: automation for Roblox workflows, reliable bots that require minimal manual intervention,
 and small utilities that remove friction for real users. Most of my work starts as a problem inside a
 community I actually manage, which keeps me honest about what is worth building.
 
@@ -77,6 +77,72 @@ a good portion of that work so other developers can read it, break it, and learn
 - **Experience:** ~5 years, self-taught
 - **Location:** Singapore, SGT (UTC+8)
 - **Status:** Happy to help with interesting projects, commission, freelance, or open source.
+
+<img align="right" src="assets/azusa-2.gif" alt="Azusa Nakano" width="130" />
+
+## Pinned Projects
+
+<div align="center">
+  <a href="https://github.com/Nekoomaruu/ChupiGpt">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nekoomaruu&repo=ChupiGpt&theme=onedark&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9" alt="ChupiGpt pinned repo" />
+  </a>
+  <a href="https://github.com/Nekoomaruu/badgeidler-extra">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nekoomaruu&repo=badgeidler-extra&theme=onedark&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9" alt="badgeidler-extra pinned repo" />
+  </a>
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Local%20AI%20Parody-232c3d?style=flat-square&logo=openai&logoColor=ff8fab" alt="Local AI parody concept" />
+  <img src="https://img.shields.io/badge/Discord%20Bot-232c3d?style=flat-square&logo=discord&logoColor=ff8fab" alt="Discord bot" />
+  <img src="https://img.shields.io/badge/TypeScript-232c3d?style=flat-square&logo=typescript&logoColor=ff8fab" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=ff8fab" alt="Automation" />
+</p>
+
+**ChupiGPT** is a playful local parody of an AI assistant for Discord communities — not a real AI bot. It runs entirely on your own machine with no model, no API, and no internet connection, so the fun is in the concept and the imitation, not in genuine AI reasoning.
+
+- Runs locally and offline: no AI model, no API keys, and no internet required
+- A parody concept, so expect intentionally simple, playful responses rather than real AI answers
+- Lightweight and self-contained, with nothing to send to an external service
+- Honest about its limits: it does not understand context or provide real moderation or AI assistance
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-232c3d?style=flat-square&logo=python&logoColor=ff8fab" alt="Python" />
+  <img src="https://img.shields.io/badge/Discord-232c3d?style=flat-square&logo=discord&logoColor=87b5d6" alt="Discord" />
+  <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=f2c14e" alt="Automation" />
+</p>
+
+**badgeidler-extra** is a small Python utility that runs a simulated game session locally on your own machine, which Discord then records as playtime for that title. To be clear about how it works: the actual game is never launched or played — only the local session is running while Discord tracks the time.
+
+- Runs a local simulated session so Discord can record playtime for a chosen title
+- The recorded time reflects the simulated session, not actual gameplay, progress, or achievements in the game
+- Simple Python tooling, easy to run and adjust; what Discord records depends on Discord recognizing the session
+
+### Open Source Work
+
+- Reusable **Luau utility modules** for Roblox developers
+- **Discord bot starter template** with slash commands and TypeScript
+- Small **automation scripts** for repetitive community tasks
+- Snippets and configs I keep reusing across projects
+
+
+### Community Work
+
+- Moderation and utility bots for my own server
+- Onboarding and role automation for new members
+- Event tooling: giveaways, activity tracking, audit logs
+- Support workflows and ticketing for member requests
+
+
+
+### Favorite Technologies
+
+- **TypeScript**, types catch the bugs I would ship at 2am
+- **Luau**, expressive and fast where it matters
+- **Node.js + Discord.js**, bots that feel instant
+- **Elysia.js**, tiny, quick backends
+- **Linux + VS Code**, my default working environment
+
+
 
 <img align="right" src="assets/ritsu-2.gif" alt="Ritsu Tainaka" width="130" />
 
@@ -110,22 +176,22 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 ## Tech Stack
 
-### Languages
+### Primary Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,lua,java,cpp,go,php,html,css&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,lua&theme=dark" alt="Primary Technologies" />
 </p>
 
-### Frameworks &amp; Runtimes
+### Familiar Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,bun,laravel&theme=dark" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=java,cpp,go,php,html,css,nodejs,express,react,nextjs,tailwind,bun,laravel&theme=dark" alt="Familiar Technologies" />
 </p>
 
-### Tools &amp; Platforms
+
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Familiar Technologies (continued)" />
 </p>
 
 <img align="right" src="assets/mugi-2.gif" alt="Tsumugi Kotobuki" width="130" />
@@ -134,80 +200,14 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 | Area | Stack | Level |
 | :-- | :-- | :-- |
-| Lua / Luau scripting | Luau, Roblox Studio, Rojo | <img src="https://img.shields.io/badge/Advanced-100%25-e75480?style=flat-square&labelColor=232c3d" alt="Advanced 100%" /> |
-| Discord bot development | Discord.js, TypeScript | <img src="https://img.shields.io/badge/Advanced-100%25-e75480?style=flat-square&labelColor=232c3d" alt="Advanced 100%" /> |
-| Backend services | Node.js, Express, Elysia.js | <img src="https://img.shields.io/badge/Strong-80%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 80%" /> |
-| TypeScript | TS, type-safe APIs | <img src="https://img.shields.io/badge/Strong-80%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 80%" /> |
-| Automation &amp; scripting | Python, Bash, Actions | <img src="https://img.shields.io/badge/Strong-75%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 75%" /> |
-| Databases | PostgreSQL, MongoDB | <img src="https://img.shields.io/badge/Comfortable-65%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 65%" /> |
-| Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Comfortable-60%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 60%" /> |
-| Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Comfortable-55%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 55%" /> |
-
-<img align="right" src="assets/azusa-2.gif" alt="Azusa Nakano" width="130" />
-
-## Pinned Projects
-
-<div align="center">
-  <a href="https://github.com/Nekoomaruu/ChupiGpt">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nekoomaruu&repo=ChupiGpt&theme=onedark&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9" alt="ChupiGpt pinned repo" />
-  </a>
-  <a href="https://github.com/Nekoomaruu/badgeidler-extra">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nekoomaruu&repo=badgeidler-extra&theme=onedark&hide_border=true&bg_color=232c3d&title_color=ff8fab&icon_color=87b5d6&text_color=f5ead9" alt="badgeidler-extra pinned repo" />
-  </a>
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Assistant-232c3d?style=flat-square&logo=openai&logoColor=ff8fab" alt="AI assistant" />
-  <img src="https://img.shields.io/badge/Discord%20Bot-232c3d?style=flat-square&logo=discord&logoColor=ff8fab" alt="Discord bot" />
-  <img src="https://img.shields.io/badge/TypeScript-232c3d?style=flat-square&logo=typescript&logoColor=ff8fab" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=ff8fab" alt="Automation" />
-</p>
-
-**ChupiGPT**, a personal AI assistant built for Discord communities: conversational help, moderation support, everyday utilities, and automation in a single bot.
-
-- Context-aware conversations scoped per channel and per user
-- Slash-command first, with permission-aware moderation helpers
-- Modular command loader so new features drop in without redeploy pain
-- Structured logging and graceful failure handling for long uptime
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-232c3d?style=flat-square&logo=python&logoColor=ff8fab" alt="Python" />
-  <img src="https://img.shields.io/badge/Discord-232c3d?style=flat-square&logo=discord&logoColor=87b5d6" alt="Discord" />
-  <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=f2c14e" alt="Automation" />
-</p>
-
-**badgeidler-extra** is a Python utility for Discord badge and playtime statistics. It runs simulated game sessions that Discord recognizes, so a profile library and its badges can grow without launching the actual games.
-
-- Simulated sessions for expanding a Discord game library
-- Playtime statistics without running the games themselves
-- Simple Python tooling, easy to run and adjust
-
-### Open Source Work
-
-- Reusable **Luau utility modules** for Roblox developers
-- **Discord bot starter template** with slash commands and TypeScript
-- Small **automation scripts** for repetitive community tasks
-- Snippets and configs I keep reusing across projects
-
-
-### Community Work
-
-- Moderation and utility bots for my own server
-- Onboarding and role automation for new members
-- Event tooling: giveaways, activity tracking, audit logs
-- Support workflows and ticketing for member requests
-
-
-
-### Favorite Technologies
-
-- **TypeScript**, types catch the bugs I would ship at 2am
-- **Luau**, expressive and fast where it matters
-- **Node.js + Discord.js**, bots that feel instant
-- **Elysia.js**, tiny, quick backends
-- **Linux + VS Code**, my default working environment
-
-
+| Lua / Luau scripting | Luau, Roblox Studio, Rojo | <img src="https://img.shields.io/badge/Level-Advanced-e75480?style=flat-square&labelColor=232c3d" alt="Advanced" /> |
+| Discord bot development | Discord.js, TypeScript | <img src="https://img.shields.io/badge/Level-Advanced-e75480?style=flat-square&labelColor=232c3d" alt="Advanced" /> |
+| Backend services | Node.js, Express, Elysia.js | <img src="https://img.shields.io/badge/Level-Proficient-87b5d6?style=flat-square&labelColor=232c3d" alt="Proficient" /> |
+| TypeScript | TS, type-safe APIs | <img src="https://img.shields.io/badge/Level-Proficient-87b5d6?style=flat-square&labelColor=232c3d" alt="Proficient" /> |
+| Automation &amp; scripting | Python, Bash, Actions | <img src="https://img.shields.io/badge/Level-Proficient-87b5d6?style=flat-square&labelColor=232c3d" alt="Proficient" /> |
+| Databases | PostgreSQL, MongoDB | <img src="https://img.shields.io/badge/Level-Intermediate-f2c14e?style=flat-square&labelColor=232c3d" alt="Intermediate" /> |
+| Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Level-Intermediate-f2c14e?style=flat-square&labelColor=232c3d" alt="Intermediate" /> |
+| Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Level-Familiar-c9d1d9?style=flat-square&labelColor=232c3d" alt="Familiar" /> |
 
 <img align="right" src="assets/yui-1.gif" alt="Yui Hirasawa" width="130" />
 
@@ -268,7 +268,7 @@ I keep communication simple: **Discord is the fastest way to reach me**, GitHub 
 code related, and the community server if you just want to hang around and see what I am building.
 
 <div align="center">
-  <a href="https://discord.com/users/" title="Discord: neko.sql"><img src="https://cdn.simpleicons.org/discord/ff8fab" height="40" alt="Discord" /></a>
+  <a href="https://discord.com/users/1056938161672044544" title="Discord: neko.sql"><img src="https://cdn.simpleicons.org/discord/ff8fab" height="40" alt="Discord" /></a>
   &nbsp;&nbsp;
   <a href="https://posronda.my.id/discord" title="Community server"><img src="https://cdn.simpleicons.org/discord/87b5d6" height="40" alt="Community server" /></a>
   &nbsp;&nbsp;
@@ -296,7 +296,7 @@ code related, and the community server if you just want to hang around and see w
 - Projects with no clear scope at all
 
 <p align="center">
-  <i>Open for commission, freelance, and open source collaboration, feel free to reach out.</i>
+  <i>I'm open to commissions, freelance projects, and open-source collaborations. Feel free to reach out.</i>
 </p>
 
 <div align="center">
