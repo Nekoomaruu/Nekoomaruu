@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <i>Building useful tools for Roblox and Discord communities.</i>
+  <i>I build little tools for Roblox and Discord communities, mostly stuff I wished existed.</i>
 </p>
 
 <table align="center">
@@ -49,7 +49,7 @@
   <a href="#contact">
     <img src="https://img.shields.io/badge/Status-Available_for_Work-232c3d?style=for-the-badge&labelColor=232c3d&color=e75480&logo=statuspage&logoColor=ff8fab" alt="Available for work" />
   </a>
-  <img src="https://img.shields.io/badge/Response-Under_24h-232c3d?style=for-the-badge&labelColor=232c3d&color=87b5d6&logo=maildotru&logoColor=87b5d6" alt="Response time" />
+  <img src="https://img.shields.io/badge/Response_time-varies-232c3d?style=for-the-badge&labelColor=232c3d&color=87b5d6&logo=maildotru&logoColor=87b5d6" alt="Response time" />
   <img src="https://img.shields.io/badge/Based_in-Singapore-232c3d?style=for-the-badge&labelColor=232c3d&color=e75480&logo=googlemaps&logoColor=ff8fab" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=Nekoomaruu&label=Profile+Views&color=232c3d&style=for-the-badge" alt="Profile views" />
 </p>
@@ -62,86 +62,17 @@
 
 ## About Me
 
-I have been writing code for about five years, and most of that time has been spent deep inside
-**Lua / Luau scripting**, **Discord bot development**, and **backend services** that keep communities running.
+Hey, I'm Nekoomaruu. I've been coding for around five years now, self-taught, and honestly most of that time went into Lua / Luau, Discord bots, and the backend bits that keep a community from falling apart at 3am.
 
-I like tools that quietly do their job: automation for Roblox workflows, bots that never need babysitting,
-and small utilities that remove friction for real users. Most of my work starts as a problem inside a
-community I actually manage, which keeps me honest about what is worth building.
+I like boring-in-a-good-way tools. Bots that just run, automation that saves me from clicking the same thing fifty times, that kind of stuff. A lot of what I build starts as "ugh, this is annoying" in a server I actually help run, so I find out pretty fast if an idea is useful or just fun to think about.
 
-My long term goal is to grow an active community, ship a complete suite of bots for it, and open source
-a good portion of that work so other developers can read it, break it, and learn from it.
+Long term? I'd love to grow my own community into something active, build out the bots it needs, and open source a decent chunk of it. If someone else can read the code, break it, learn something... cool, that's kinda the point.
 
 - **Role:** Backend Engineer & Bot Creator
 - **Focus:** Lua / Luau, Discord Bots, Backend, Automation
 - **Experience:** ~5 years, self-taught
 - **Location:** Singapore, SGT (UTC+8)
-- **Status:** Happy to help with interesting projects, commission, freelance, or open source.
-
-<img align="right" src="assets/ritsu-2.gif" alt="Ritsu Tainaka" width="130" />
-
-## What I Do
-
-### Backend Engineering
-REST APIs, background workers, queues, caching, and database design. I build services that stay online, log properly, and are easy to redeploy.
-<sub>Node.js • TypeScript • Express • Elysia.js • SQL</sub>
-
-### Discord Bots
-Slash commands, moderation, ticketing, giveaways, role automation and AI assistants, built for servers with real traffic, not demos.
-<sub>Discord.js • TypeScript • Webhooks • Sharding</sub>
-
-### Roblox / Luau
-Reusable Luau modules, game systems, data stores, and internal tooling that speeds up the boring parts of Roblox development.
-<sub>Luau • Roblox Studio • DataStore • Rojo</sub>
-
-### Automation
-Scripts and pipelines that remove repetitive work: scheduled jobs, report generation, deployments, and community housekeeping.
-<sub>Python • Bash • GitHub Actions • Cron</sub>
-
-### Web & Interfaces
-Dashboards and landing pages for the bots and services I run, clean, responsive, dark-first, and fast to load.
-<sub>HTML • CSS • Tailwind • React • Next.js</sub>
-
-### Community Building
-Structuring servers, onboarding flows, moderation policy, and events. Engineering is only half of keeping a community healthy.
-<sub>Moderation • Onboarding • Events • Support</sub>
-
-<img align="right" src="assets/mio-1.gif" alt="Mio Akiyama" width="130" />
-
-## Tech Stack
-
-### Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,lua,java,cpp,go,php,html,css&theme=dark" alt="Languages" />
-</p>
-
-### Frameworks &amp; Runtimes
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,bun,laravel&theme=dark" alt="Frameworks" />
-</p>
-
-### Tools &amp; Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Tools" />
-</p>
-
-<img align="right" src="assets/mugi-2.gif" alt="Tsumugi Kotobuki" width="130" />
-
-## Skill Overview
-
-| Area | Stack | Level |
-| :-- | :-- | :-- |
-| Lua / Luau scripting | Luau, Roblox Studio, Rojo | <img src="https://img.shields.io/badge/Advanced-100%25-e75480?style=flat-square&labelColor=232c3d" alt="Advanced 100%" /> |
-| Discord bot development | Discord.js, TypeScript | <img src="https://img.shields.io/badge/Advanced-100%25-e75480?style=flat-square&labelColor=232c3d" alt="Advanced 100%" /> |
-| Backend services | Node.js, Express, Elysia.js | <img src="https://img.shields.io/badge/Strong-80%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 80%" /> |
-| TypeScript | TS, type-safe APIs | <img src="https://img.shields.io/badge/Strong-80%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 80%" /> |
-| Automation &amp; scripting | Python, Bash, Actions | <img src="https://img.shields.io/badge/Strong-75%25-87b5d6?style=flat-square&labelColor=232c3d" alt="Strong 75%" /> |
-| Databases | PostgreSQL, MongoDB | <img src="https://img.shields.io/badge/Comfortable-65%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 65%" /> |
-| Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Comfortable-60%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 60%" /> |
-| Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Comfortable-55%25-f2c14e?style=flat-square&labelColor=232c3d" alt="Comfortable 55%" /> |
+- **Status:** Open to commissions, freelance work, or open source stuff that sounds fun.
 
 <img align="right" src="assets/azusa-2.gif" alt="Azusa Nakano" width="130" />
 
@@ -157,18 +88,18 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Assistant-232c3d?style=flat-square&logo=openai&logoColor=ff8fab" alt="AI assistant" />
+  <img src="https://img.shields.io/badge/Local%20AI%20Parody-232c3d?style=flat-square&logo=openai&logoColor=ff8fab" alt="Local AI parody concept" />
   <img src="https://img.shields.io/badge/Discord%20Bot-232c3d?style=flat-square&logo=discord&logoColor=ff8fab" alt="Discord bot" />
   <img src="https://img.shields.io/badge/TypeScript-232c3d?style=flat-square&logo=typescript&logoColor=ff8fab" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=ff8fab" alt="Automation" />
 </p>
 
-**ChupiGPT**, a personal AI assistant built for Discord communities: conversational help, moderation support, everyday utilities, and automation in a single bot.
+Okay so **ChupiGPT** is a joke, basically. It's a local parody of an AI assistant for Discord, not an actual AI bot. There's no model behind it, no API, it doesn't even need internet. It just runs on your machine and pretends, which ngl is most of the fun.
 
-- Context-aware conversations scoped per channel and per user
-- Slash-command first, with permission-aware moderation helpers
-- Modular command loader so new features drop in without redeploy pain
-- Structured logging and graceful failure handling for long uptime
+- Runs fully offline on your own machine. No model, no API keys, no internet, nothing phoning home
+- Expect silly, simple replies. It's imitating an AI assistant, not being one
+- Small and self-contained, so there's nothing to configure with some external service
+- It doesn't understand context and it won't moderate your server for you. I won't pretend otherwise lol
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-232c3d?style=flat-square&logo=python&logoColor=ff8fab" alt="Python" />
@@ -176,48 +107,112 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
   <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=f2c14e" alt="Automation" />
 </p>
 
-**badgeidler-extra** is a Python utility for Discord badge and playtime statistics. It runs simulated game sessions that Discord recognizes, so a profile library and its badges can grow without launching the actual games.
+**badgeidler-extra** is a little Python thing I made that starts a fake game session on your own PC, and Discord then logs it as playtime for that game. Just so we're clear: the game itself never opens. You're not playing anything. Discord is just watching the local session and counting the minutes.
 
-- Simulated sessions for expanding a Discord game library
-- Playtime statistics without running the games themselves
-- Simple Python tooling, easy to run and adjust
+- Starts a simulated session locally so Discord records playtime for a title you pick
+- That time is session time, not actual gameplay. No progress, no achievements, none of that
+- Plain Python, easy to tweak. Whether Discord counts it depends on Discord recognizing the session, btw
 
 ### Open Source Work
 
-- Reusable **Luau utility modules** for Roblox developers
+- Luau utility modules other Roblox devs can just drop in
 - **Discord bot starter template** with slash commands and TypeScript
 - Small **automation scripts** for repetitive community tasks
-- Snippets and configs I keep reusing across projects
+- Snippets and configs I keep copying between projects anyway
 
 
 ### Community Work
 
-- Moderation and utility bots for my own server
-- Onboarding and role automation for new members
-- Event tooling: giveaways, activity tracking, audit logs
-- Support workflows and ticketing for member requests
+- Moderation and utility bots for my own server (dogfooding, basically)
+- Onboarding and role automation, because doing that by hand gets old fast
+- Event stuff: giveaways, activity tracking, audit logs
+- Ticketing so member requests don't get buried in chat
 
 
 
 ### Favorite Technologies
 
-- **TypeScript**, types catch the bugs I would ship at 2am
-- **Luau**, expressive and fast where it matters
-- **Node.js + Discord.js**, bots that feel instant
-- **Elysia.js**, tiny, quick backends
-- **Linux + VS Code**, my default working environment
+- **TypeScript**. Types have saved me from shipping dumb bugs at 2am more times than I'll admit
+- **Luau**, it just feels good to write and it's fast where it counts
+- **Node.js + Discord.js** for bots that respond instantly
+- **Elysia.js** when I want a backend that's tiny and quick
+- **Linux + VS Code**, my usual setup
 
 
+
+<img align="right" src="assets/ritsu-2.gif" alt="Ritsu Tainaka" width="130" />
+
+## What I Do
+
+### Backend Engineering
+APIs, background workers, queues, caching, database design, the unglamorous stuff. I try to make services that stay up, log things properly, and don't scare me when it's time to redeploy.
+<sub>Node.js • TypeScript • Express • Elysia.js • SQL</sub>
+
+### Discord Bots
+Slash commands, moderation, ticketing, giveaways, role automation, even AI assistant stuff. Built for servers with actual people in them, not just demo screenshots.
+<sub>Discord.js • TypeScript • Webhooks • Sharding</sub>
+
+### Roblox / Luau
+Luau modules I can reuse, game systems, data stores, internal tools. Mostly things that make the boring parts of Roblox dev take five minutes instead of an hour.
+<sub>Luau • Roblox Studio • DataStore • Rojo</sub>
+
+### Automation
+If I catch myself doing the same task every week, I'll probably script it. Scheduled jobs, reports, deployments, community housekeeping, that sort of thing.
+<sub>Python • Bash • GitHub Actions • Cron</sub>
+
+### Web & Interfaces
+Dashboards and landing pages for my own bots and services. Clean, dark-first (obviously), works on mobile, loads fast.
+<sub>HTML • CSS • Tailwind • React • Next.js</sub>
+
+### Community Building
+Setting up servers, onboarding flows, mod policy, events. The code is honestly only half of keeping a community alive, the rest is people stuff.
+<sub>Moderation • Onboarding • Events • Support</sub>
+
+<img align="right" src="assets/mio-1.gif" alt="Mio Akiyama" width="130" />
+
+## Tech Stack
+
+### Primary Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,lua&theme=dark" alt="Primary Technologies" />
+</p>
+
+### Familiar Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,go,php,html,css,nodejs,express,react,nextjs,tailwind,bun,laravel&theme=dark" alt="Familiar Technologies" />
+</p>
+
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,docker,postgres,mongodb,ae&theme=dark" alt="Familiar Technologies (continued)" />
+</p>
+
+<img align="right" src="assets/mugi-2.gif" alt="Tsumugi Kotobuki" width="130" />
+
+## Skill Overview
+
+| Area | Stack | Level |
+| :-- | :-- | :-- |
+| Lua / Luau scripting | Luau, Roblox Studio, Rojo | <img src="https://img.shields.io/badge/Level-Advanced-e75480?style=flat-square&labelColor=232c3d" alt="Advanced" /> |
+| Discord bot development | Discord.js, TypeScript | <img src="https://img.shields.io/badge/Level-Advanced-e75480?style=flat-square&labelColor=232c3d" alt="Advanced" /> |
+| Backend services | Node.js, Express, Elysia.js | <img src="https://img.shields.io/badge/Level-Proficient-87b5d6?style=flat-square&labelColor=232c3d" alt="Proficient" /> |
+| TypeScript | TS, type-safe APIs | <img src="https://img.shields.io/badge/Level-Proficient-87b5d6?style=flat-square&labelColor=232c3d" alt="Proficient" /> |
+| Automation &amp; scripting | Python, Bash, Actions | <img src="https://img.shields.io/badge/Level-Proficient-87b5d6?style=flat-square&labelColor=232c3d" alt="Proficient" /> |
+| Databases | PostgreSQL, MongoDB | <img src="https://img.shields.io/badge/Level-Intermediate-f2c14e?style=flat-square&labelColor=232c3d" alt="Intermediate" /> |
+| Frontend | HTML, CSS, Tailwind, React | <img src="https://img.shields.io/badge/Level-Intermediate-f2c14e?style=flat-square&labelColor=232c3d" alt="Intermediate" /> |
+| Systems &amp; DevOps | Linux, Docker, CI/CD | <img src="https://img.shields.io/badge/Level-Familiar-c9d1d9?style=flat-square&labelColor=232c3d" alt="Familiar" /> |
 
 <img align="right" src="assets/yui-1.gif" alt="Yui Hirasawa" width="130" />
 
 ## Current Focus
 
-- Expanding **ChupiGPT** with smarter context handling and moderation utilities
-- Migrating my Discord bot stack to **TypeScript** on a shared backend service
-- Writing reusable **Luau modules** for Roblox tooling
-- Building a small web dashboard (HTML / CSS / React) for bot configuration
-- Growing and moderating my community server
+- Moving my Discord bot stack over to TypeScript on one shared backend
+- Writing Luau modules I'll actually reuse for Roblox tooling
+- A small web dashboard (HTML / CSS / React) for bot settings, so I stop editing config files by hand
+- Growing my community server and keeping it moderated
 
 <img align="right" src="assets/mio-2.gif" alt="Mio Akiyama" width="130" />
 
@@ -264,11 +259,10 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 ## Contact
 
-I keep communication simple: **Discord is the fastest way to reach me**, GitHub issues for anything
-code related, and the community server if you just want to hang around and see what I am building.
+Discord's the fastest way to reach me, tbh. For code stuff, GitHub issues work better since I can actually track them. Or just drop by the community server if you want to see what I'm up to.
 
 <div align="center">
-  <a href="https://discord.com/users/" title="Discord: neko.sql"><img src="https://cdn.simpleicons.org/discord/ff8fab" height="40" alt="Discord" /></a>
+  <a href="https://discord.com/users/1056938161672044544" title="Discord: neko.sql"><img src="https://cdn.simpleicons.org/discord/ff8fab" height="40" alt="Discord" /></a>
   &nbsp;&nbsp;
   <a href="https://posronda.my.id/discord" title="Community server"><img src="https://cdn.simpleicons.org/discord/87b5d6" height="40" alt="Community server" /></a>
   &nbsp;&nbsp;
@@ -284,23 +278,23 @@ code related, and the community server if you just want to hang around and see w
 ### Before You Message Me
 
 **Helpful to include**
-- What you are building and who it is for
-- Platform: Roblox, Discord, or a web backend
-- Deadline and rough budget range
-- Any existing code or repository
+- What you're building, and who it's for
+- Platform (Roblox, Discord, web backend?)
+- Deadline and a rough budget range
+- Existing code or a repo link, if there is one
 
 **Things I do not take on**
 - Exploits, cheats, or anything against platform ToS
-- Account selling, botting, or spam automation
+- Account selling, botting, spam automation. Nope
 - Unpaid "exposure" work
-- Projects with no clear scope at all
+- Projects where nobody knows what the scope is yet
 
 <p align="center">
-  <i>Open for commission, freelance, and open source collaboration, feel free to reach out.</i>
+  <i>I'm open to commissions, freelance projects, and open-source collaborations. Just send me a message.</i>
 </p>
 
 <div align="center">
-  <sub>Any security or exploit research mentioned in my work is strictly for educational and defensive purposes.</sub>
+  <sub>Quick note: any security or exploit research I mention is for learning and defense only.</sub>
 
 </div>
 
