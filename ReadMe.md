@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <i>Building useful tools for Roblox and Discord communities.</i>
+  <i>I build little tools for Roblox and Discord communities, mostly stuff I wished existed.</i>
 </p>
 
 <table align="center">
@@ -76,7 +76,7 @@ a good portion of that work so other developers can read it, break it, and learn
 - **Focus:** Lua / Luau, Discord Bots, Backend, Automation
 - **Experience:** ~5 years, self-taught
 - **Location:** Singapore, SGT (UTC+8)
-- **Status:** Happy to help with interesting projects, commission, freelance, or open source.
+- **Status:** Open to commissions, freelance work, or open source stuff that sounds fun.
 
 <img align="right" src="assets/azusa-2.gif" alt="Azusa Nakano" width="130" />
 
@@ -98,12 +98,12 @@ a good portion of that work so other developers can read it, break it, and learn
   <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=ff8fab" alt="Automation" />
 </p>
 
-**ChupiGPT** is a playful local parody of an AI assistant for Discord communities, not a real AI bot. It runs entirely on your own machine with no model, no API, and no internet connection, so the fun is in the concept and the imitation, not in genuine AI reasoning.
+Okay so **ChupiGPT** is a joke, basically. It's a local parody of an AI assistant for Discord, not an actual AI bot. There's no model behind it, no API, it doesn't even need internet. It just runs on your machine and pretends, which ngl is most of the fun.
 
-- Runs locally and offline: no AI model, no API keys, and no internet required
-- A parody concept, so expect intentionally simple, playful responses rather than real AI answers
-- Lightweight and self-contained, with nothing to send to an external service
-- Honest about its limits: it does not understand context or provide real moderation or AI assistance
+- Runs fully offline on your own machine. No model, no API keys, no internet, nothing phoning home
+- Expect silly, simple replies. It's imitating an AI assistant, not being one
+- Small and self-contained, so there's nothing to configure with some external service
+- It doesn't understand context and it won't moderate your server for you. I won't pretend otherwise lol
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-232c3d?style=flat-square&logo=python&logoColor=ff8fab" alt="Python" />
@@ -111,36 +111,36 @@ a good portion of that work so other developers can read it, break it, and learn
   <img src="https://img.shields.io/badge/Automation-232c3d?style=flat-square&logo=githubactions&logoColor=f2c14e" alt="Automation" />
 </p>
 
-**badgeidler-extra** is a small Python utility that runs a simulated game session locally on your own machine, which Discord then records as playtime for that title. To be clear about how it works: the actual game is never launched or played. Only the local session is running while Discord tracks the time.
+**badgeidler-extra** is a little Python thing I made that starts a fake game session on your own PC, and Discord then logs it as playtime for that game. Just so we're clear: the game itself never opens. You're not playing anything. Discord is just watching the local session and counting the minutes.
 
-- Runs a local simulated session so Discord can record playtime for a chosen title
-- The recorded time reflects the simulated session, not actual gameplay, progress, or achievements in the game
-- Simple Python tooling, easy to run and adjust; what Discord records depends on Discord recognizing the session
+- Starts a simulated session locally so Discord records playtime for a title you pick
+- That time is session time, not actual gameplay. No progress, no achievements, none of that
+- Plain Python, easy to tweak. Whether Discord counts it depends on Discord recognizing the session, btw
 
 ### Open Source Work
 
 - Reusable **Luau utility modules** for Roblox developers
 - **Discord bot starter template** with slash commands and TypeScript
 - Small **automation scripts** for repetitive community tasks
-- Snippets and configs I keep reusing across projects
+- Snippets and configs I keep copying between projects anyway
 
 
 ### Community Work
 
 - Moderation and utility bots for my own server
-- Onboarding and role automation for new members
-- Event tooling: giveaways, activity tracking, audit logs
-- Support workflows and ticketing for member requests
+- Onboarding and role automation, because doing that by hand gets old fast
+- Event stuff: giveaways, activity tracking, audit logs
+- Ticketing so member requests don't get buried in chat
 
 
 
 ### Favorite Technologies
 
-- **TypeScript**, types catch the bugs I would ship at 2am
-- **Luau**, expressive and fast where it matters
-- **Node.js + Discord.js**, bots that feel instant
-- **Elysia.js**, tiny, quick backends
-- **Linux + VS Code**, my default working environment
+- **TypeScript**. Types have saved me from shipping dumb bugs at 2am more times than I'll admit
+- **Luau**, it just feels good to write and it's fast where it counts
+- **Node.js + Discord.js** for bots that respond instantly
+- **Elysia.js** when I want a backend that's tiny and quick
+- **Linux + VS Code**, my usual setup
 
 
 
@@ -149,27 +149,27 @@ a good portion of that work so other developers can read it, break it, and learn
 ## What I Do
 
 ### Backend Engineering
-REST APIs, background workers, queues, caching, and database design. I build services that stay online, log properly, and are easy to redeploy.
+APIs, background workers, queues, caching, database design, the unglamorous stuff. I try to make services that stay up, log things properly, and don't scare me when it's time to redeploy.
 <sub>Node.js • TypeScript • Express • Elysia.js • SQL</sub>
 
 ### Discord Bots
-Slash commands, moderation, ticketing, giveaways, role automation and AI assistants, built for servers with real traffic, not demos.
+Slash commands, moderation, ticketing, giveaways, role automation, even AI assistant stuff. Built for servers with actual people in them, not just demo screenshots.
 <sub>Discord.js • TypeScript • Webhooks • Sharding</sub>
 
 ### Roblox / Luau
-Reusable Luau modules, game systems, data stores, and internal tooling that speeds up the boring parts of Roblox development.
+Luau modules I can reuse, game systems, data stores, internal tools. Mostly things that make the boring parts of Roblox dev take five minutes instead of an hour.
 <sub>Luau • Roblox Studio • DataStore • Rojo</sub>
 
 ### Automation
-Scripts and pipelines that remove repetitive work: scheduled jobs, report generation, deployments, and community housekeeping.
+If I catch myself doing the same task every week, I'll probably script it. Scheduled jobs, reports, deployments, community housekeeping, that sort of thing.
 <sub>Python • Bash • GitHub Actions • Cron</sub>
 
 ### Web & Interfaces
-Dashboards and landing pages for the bots and services I run, clean, responsive, dark-first, and fast to load.
+Dashboards and landing pages for my own bots and services. Clean, dark-first (obviously), works on mobile, loads fast.
 <sub>HTML • CSS • Tailwind • React • Next.js</sub>
 
 ### Community Building
-Structuring servers, onboarding flows, moderation policy, and events. Engineering is only half of keeping a community healthy.
+Setting up servers, onboarding flows, mod policy, events. The code is honestly only half of keeping a community alive, the rest is people stuff.
 <sub>Moderation • Onboarding • Events • Support</sub>
 
 <img align="right" src="assets/mio-1.gif" alt="Mio Akiyama" width="130" />
@@ -215,8 +215,8 @@ Structuring servers, onboarding flows, moderation policy, and events. Engineerin
 
 - Migrating my Discord bot stack to **TypeScript** on a shared backend service
 - Writing reusable **Luau modules** for Roblox tooling
-- Building a small web dashboard (HTML / CSS / React) for bot configuration
-- Growing and moderating my community server
+- A small web dashboard (HTML / CSS / React) for bot settings, so I stop editing config files by hand
+- Growing my community server and keeping it moderated
 
 <img align="right" src="assets/mio-2.gif" alt="Mio Akiyama" width="130" />
 
@@ -283,23 +283,23 @@ code related, and the community server if you just want to hang around and see w
 ### Before You Message Me
 
 **Helpful to include**
-- What you are building and who it is for
-- Platform: Roblox, Discord, or a web backend
-- Deadline and rough budget range
-- Any existing code or repository
+- What you're building, and who it's for
+- Platform (Roblox, Discord, web backend?)
+- Deadline and a rough budget range
+- Existing code or a repo link, if there is one
 
 **Things I do not take on**
 - Exploits, cheats, or anything against platform ToS
-- Account selling, botting, or spam automation
+- Account selling, botting, spam automation. Nope
 - Unpaid "exposure" work
-- Projects with no clear scope at all
+- Projects where nobody knows what the scope is yet
 
 <p align="center">
-  <i>I'm open to commissions, freelance projects, and open-source collaborations. Feel free to reach out.</i>
+  <i>I'm open to commissions, freelance projects, and open-source collaborations. Just send me a message.</i>
 </p>
 
 <div align="center">
-  <sub>Any security or exploit research mentioned in my work is strictly for educational and defensive purposes.</sub>
+  <sub>Quick note: any security or exploit research I mention is for learning and defense only.</sub>
 
 </div>
 
