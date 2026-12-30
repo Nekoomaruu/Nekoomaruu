@@ -62,15 +62,11 @@
 
 ## About Me
 
-I have been writing code for about five years, and most of that time has been spent deep inside
-**Lua / Luau scripting**, **Discord bot development**, and **backend services** that keep communities running.
+Hey, I'm Nekoomaruu. I've been coding for around five years now, self-taught, and honestly most of that time went into Lua / Luau, Discord bots, and the backend bits that keep a community from falling apart at 3am.
 
-I like tools that quietly do their job: automation for Roblox workflows, reliable bots that require minimal manual intervention,
-and small utilities that remove friction for real users. Most of my work starts as a problem inside a
-community I actually manage, which keeps me honest about what is worth building.
+I like boring-in-a-good-way tools. Bots that just run, automation that saves me from clicking the same thing fifty times, that kind of stuff. A lot of what I build starts as "ugh, this is annoying" in a server I actually help run, so I find out pretty fast if an idea is useful or just fun to think about.
 
-My long term goal is to grow an active community, ship a complete suite of bots for it, and open source
-a good portion of that work so other developers can read it, break it, and learn from it.
+Long term? I'd love to grow my own community into something active, build out the bots it needs, and open source a decent chunk of it. If someone else can read the code, break it, learn something... cool, that's kinda the point.
 
 - **Role:** Backend Engineer & Bot Creator
 - **Focus:** Lua / Luau, Discord Bots, Backend, Automation
@@ -119,7 +115,7 @@ Okay so **ChupiGPT** is a joke, basically. It's a local parody of an AI assistan
 
 ### Open Source Work
 
-- Reusable **Luau utility modules** for Roblox developers
+- Luau utility modules other Roblox devs can just drop in
 - **Discord bot starter template** with slash commands and TypeScript
 - Small **automation scripts** for repetitive community tasks
 - Snippets and configs I keep copying between projects anyway
@@ -127,7 +123,7 @@ Okay so **ChupiGPT** is a joke, basically. It's a local parody of an AI assistan
 
 ### Community Work
 
-- Moderation and utility bots for my own server
+- Moderation and utility bots for my own server (dogfooding, basically)
 - Onboarding and role automation, because doing that by hand gets old fast
 - Event stuff: giveaways, activity tracking, audit logs
 - Ticketing so member requests don't get buried in chat
@@ -214,7 +210,7 @@ Setting up servers, onboarding flows, mod policy, events. The code is honestly o
 ## Current Focus
 
 - Migrating my Discord bot stack to **TypeScript** on a shared backend service
-- Writing reusable **Luau modules** for Roblox tooling
+- Writing Luau modules I'll actually reuse for Roblox tooling
 - A small web dashboard (HTML / CSS / React) for bot settings, so I stop editing config files by hand
 - Growing my community server and keeping it moderated
 
@@ -263,8 +259,7 @@ Setting up servers, onboarding flows, mod policy, events. The code is honestly o
 
 ## Contact
 
-I keep communication simple: **Discord is the fastest way to reach me**, GitHub issues for anything
-code related, and the community server if you just want to hang around and see what I am building.
+Discord's the fastest way to reach me, tbh. For code stuff, GitHub issues work better since I can actually track them. Or just drop by the community server if you want to see what I'm up to.
 
 <div align="center">
   <a href="https://discord.com/users/1056938161672044544" title="Discord: neko.sql"><img src="https://cdn.simpleicons.org/discord/ff8fab" height="40" alt="Discord" /></a>
